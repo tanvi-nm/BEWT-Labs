@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="text">Perform an Event</h1>
+    <button id="btn1">Click Me or Press a Key</button>
+
+    <script>
+        
+        document.getElementById("text").addEventListener("mouseenter", () => {
+            console.log("Mouse event triggered");
+        })
+
+        document.body.addEventListener('keyup', (e) => {
+            if (e.key.toUpperCase() === 'K') {
+                console.log('Keyboard event triggered');
+            }
+        });
+    </script>
+</body>
+</html>

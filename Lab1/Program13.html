@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function getDouble(n) {
+            return 2*n;
+        }
+
+        function getSquare(n) {
+            return n*n;
+        }
+
+        function calculate(n, operationFun) {
+            return operationFun(n);
+        }
+
+        console.log(calculate(5, getDouble));
+        console.log(calculate(5, getSquare));
+    </script>
+</body>
+</html>

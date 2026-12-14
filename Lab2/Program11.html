@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Program11</title>
+</head>
+<body>
+    <script>
+        const marks = [85, 92, 78, 90, 88];
+        const filteredMarks = marks.filter((mark) => mark > 70);
+
+        for (mark of filteredMarks) {
+            console.log(mark);
+        }
+
+        console.log("Find method: " + marks.find((mark) => mark > 90));
+    </script>
+</body>
+</html>

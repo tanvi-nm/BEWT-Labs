@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Program1</title>
+</head>
+<body>
+
+    <script>
+        const maxMarks = 100;
+        let name = "Tanvi";
+        let letMarks = 0;
+        var varMarks = 0;
+    
+        function getMarks() {
+            letMarks = 80;
+            varMarks = 80;
+        }
+
+        function updateMarks() {
+            letMarks = 90;
+            varMarks = 90;
+        }
+
+        getMarks();
+        updateMarks();
+
+        console.log("Name\t\tVar Marks\t\tLet Marks\t\tMaximum Marks");
+        console.log(`${name}\t\t${varMarks}\t\t\t\t${letMarks}\t\t\t\t${maxMarks}`);
+
+    </script>
+</body>
+</html>
